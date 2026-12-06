@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=UniOS-Update
+Comment=Update your UniOS system
+Icon=unios-allcheck
+Type=Application
+Terminal=false
+Exec=unios-update-gui
+Categories=Utility
